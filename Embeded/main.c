@@ -4,6 +4,7 @@
 #include "ChipConfig.h"
 #include "IO.h"
 #include "timer.h"
+#include "PWM.h"
 
 int main (void){
 
@@ -29,7 +30,9 @@ int main (void){
     LED_ROUGE_2 = 1;
     LED_VERTE_2 = 1;
     
-
+    InitPWM();
+    PWMUpdateSpeed();
+    
     // Boucle Principale
     while(1)
     {
