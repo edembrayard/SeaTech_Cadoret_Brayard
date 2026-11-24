@@ -2,6 +2,7 @@
 #include "IO.h"
 #include "PWM.h"
 #include "Robot.h"
+#include "ToolBox.h"
 #define PWMPER 24.0
 
 float acceleration = 1;
@@ -25,6 +26,7 @@ void InitPWM(void) {
     PTCONbits.PTEN = 1;
 }
 double talon = 50;
+
 
 void PWMUpdateSpeed()
 {
@@ -95,3 +97,14 @@ void PWMSetSpeed(float vitesseEnPourcents, int numMoteur)
     }
 }
 */
+
+void PWMSetSpeedConsigne(float vitesseEnPourcents, char moteur)
+{
+    if ( moteur == MOTEUR_GAUCHE){
+        robotState.vitesseGaucheConsigne = vitesseEnPourcents; 
+        }
+     if ( moteur == MOTEUR_DROIT){
+        robotState.vitesseDroiteConsigne = vitesseEnPourcents; 
+        }
+  }
+

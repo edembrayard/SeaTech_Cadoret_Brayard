@@ -12,6 +12,7 @@
 void InitPWM(void);
 //void PWMSetSpeed(float,int);
 void PWMUpdateSpeed();
+void PWMSetSpeedConsigne (float,char);
 
 #endif	/* PWM_H */
 

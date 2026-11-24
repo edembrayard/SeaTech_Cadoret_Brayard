@@ -15,6 +15,7 @@ typedef struct robotStateBITS {
             float vitesseGaucheCommandeCourante;
             float vitesseDroiteConsigne;
             float vitesseDroiteCommandeCourante;
+            float vitesseEnPourcents;
         };
     };
 } ROBOT_STATE_BITS;
